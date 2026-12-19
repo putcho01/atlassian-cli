@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.9](https://github.com/putcho01/atlassian-cli/compare/v0.2.8...v0.2.9) - 2026-12-19
+
+- build(deps): bump the patch group with 3 updates by @dependabot[bot] in https://github.com/putcho01/atlassian-cli/pull/28
+- build(deps): bump github.com/modelcontextprotocol/go-sdk from 1.8.0 to 1.9.0 by @dependabot[bot] in https://github.com/putcho01/atlassian-cli/pull/27
+- docs: add shields.io badges to README by @putcho01 in https://github.com/putcho01/atlassian-cli/pull/30
+
 ## [v0.2.8](https://github.com/putcho01/atlassian-cli/compare/v0.2.7...v0.2.8) - 2026-11-28
 
 - :bug: fix CI failure detection, content loss in conversion, restrictions, and --field by @putcho01 in https://github.com/putcho01/atlassian-cli/pull/23
