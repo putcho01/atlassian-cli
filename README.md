@@ -12,16 +12,38 @@
 
 <div align="center">
   <a href="https://github.com/putcho01/atlassian-cli/releases">
-    <img src="https://img.shields.io/github/v/release/putcho01/atlassian-cli?color=3670A0" alt="Release">
+    <img src="https://img.shields.io/github/v/release/putcho01/atlassian-cli?color=3670A0&logo=github" alt="Release">
   </a>
-  <a href="https://github.com/putcho01/atlassian-cli/commits/main">
-    <img src="https://img.shields.io/github/commit-activity/m/putcho01/atlassian-cli" alt="Commit activity">
+  <a href="https://pkg.go.dev/github.com/putcho01/atlassian-cli">
+    <img src="https://pkg.go.dev/badge/github.com/putcho01/atlassian-cli.svg" alt="Go Reference">
   </a>
   <a href="https://opensource.org/licenses/MIT">
     <img src="https://img.shields.io/badge/License-MIT-yellow.svg?color=3670A0" alt="License: MIT">
   </a>
-  <a href="https://pkg.go.dev/github.com/putcho01/atlassian-cli">
-    <img src="https://pkg.go.dev/badge/github.com/putcho01/atlassian-cli.svg" alt="Go Reference">
+</div>
+
+<div align="center">
+  <a href="https://go.dev/">
+    <img src="https://img.shields.io/github/go-mod/go-version/putcho01/atlassian-cli?logo=go&logoColor=white&color=00ADD8" alt="Go version">
+  </a>
+  <a href="https://www.atlassian.com/software/jira">
+    <img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white" alt="Jira">
+  </a>
+  <a href="https://www.atlassian.com/software/confluence">
+    <img src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white" alt="Confluence">
+  </a>
+  <a href="#mcp-server">
+    <img src="https://img.shields.io/badge/MCP-server-8A2BE2?logo=modelcontextprotocol&logoColor=white" alt="MCP Server">
+  </a>
+  <img src="https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20windows-lightgrey" alt="Platforms">
+</div>
+
+<div align="center">
+  <a href="https://github.com/putcho01/atlassian-cli/stargazers">
+    <img src="https://img.shields.io/github/stars/putcho01/atlassian-cli?style=social" alt="GitHub stars">
+  </a>
+  <a href="https://github.com/putcho01/atlassian-cli/releases">
+    <img src="https://img.shields.io/github/downloads/putcho01/atlassian-cli/total?color=3670A0" alt="Downloads">
   </a>
 </div>
 
