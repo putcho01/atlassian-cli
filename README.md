@@ -11,9 +11,6 @@
 <br />
 
 <div align="center">
-  <a href="https://github.com/putcho01/atlassian-cli/actions/workflows/ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/putcho01/atlassian-cli/ci.yml?branch=main&label=test&logo=githubactions&logoColor=white" alt="Test">
-  </a>
   <a href="https://github.com/putcho01/atlassian-cli/releases">
     <img src="https://img.shields.io/github/v/release/putcho01/atlassian-cli?color=3670A0&logo=github" alt="Release">
   </a>
@@ -47,12 +44,6 @@
   </a>
   <a href="https://github.com/putcho01/atlassian-cli/releases">
     <img src="https://img.shields.io/github/downloads/putcho01/atlassian-cli/total?color=3670A0" alt="Downloads">
-  </a>
-  <a href="https://github.com/putcho01/atlassian-cli/commits/main">
-    <img src="https://img.shields.io/github/last-commit/putcho01/atlassian-cli?color=3670A0" alt="Last commit">
-  </a>
-  <a href="https://github.com/putcho01/atlassian-cli/commits/main">
-    <img src="https://img.shields.io/github/commit-activity/m/putcho01/atlassian-cli?color=3670A0" alt="Commit activity">
   </a>
 </div>
 
